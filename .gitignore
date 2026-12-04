@@ -1,0 +1,9 @@
+node_modules/\ndist/\n.env\n.env.*\n!.env.example\n
+node_modules/
+.env
+.env.*
+!.env.example
+secrets/
+dist/
+build/
+*.log
